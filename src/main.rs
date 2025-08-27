@@ -20,4 +20,11 @@ fn main() {
     let mut stone_cold: String = String::from("Hell, ");
     stone_cold.push_str("yeah!");
     println!("Stone Cold says: {}", stone_cold);
+
+    let sum = add(45, 55);
+    println!("The sum is: {}", sum);
+}
+
+fn add(x: i32, y: i32) -> i32 {
+    x + y
 }
